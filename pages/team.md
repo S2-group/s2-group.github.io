@@ -101,7 +101,7 @@ team:
     desc: PhD Student
     website: https://www.linkedin.com/in/keerthiga-rajenthiram
   - name: Rumbidzai Chitakunye
-    img: /img/people/Rumbidzai.jpg
+    img: /img/people/rumbidzai.jpg
     desc: PhD Student
     website: https://www.linkedin.com/in/rumbidzai-chitakunye-b2b4aa178/
   - name: Engelbert Fellinger

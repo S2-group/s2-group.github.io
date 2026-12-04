@@ -29,7 +29,7 @@ team:
     github: https://github.com/xJREB
     twitter: https://twitter.com/JREB1990
   - name: Dr. Vincenzo Stoico
-    img: /img/people/Vincenzo.jpg
+    img: /img/people/Vincenzo.jpeg
     desc: Assistant Professor
     website: https://vstoico.gitlab.io
     url: https://vstoico.gitlab.io

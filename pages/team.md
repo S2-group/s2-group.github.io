@@ -36,7 +36,7 @@ team:
     mastodon: https://mastodon.acm.org/@vnzstc
     github: https://github.com/vnzstc
   - name: Dr. Markus Funke
-    img: /img/people/markus.jpeg
+    img: /img/people/Markus.jpg
     desc: Assistant Professor
     website: https://www.linkedin.com/in/markus-t-funke
     url: https://www.linkedin.com/in/markus-t-funke

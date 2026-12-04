@@ -52,6 +52,11 @@ team:
     website: https://vinnydsstos.github.io/academic-bio/
     url: https://vinnydsstos.github.io/academic-bio/
     github: https://github.com/vinnydsstos
+  - name: Aastha Pant
+    img: /img/people/Aastha.jpeg
+    desc: Postdoc Researcher
+    website: https://aasthapant.com/
+    url: https://www.linkedin.com/in/aastha-pant-ph-d-189012161/
   - name: Dr. Remco de Boer
     img: /img/people/remco.jpeg
     desc: Research Fellow - Digital Architecture
@@ -96,7 +101,7 @@ team:
     desc: PhD Student
     website: https://www.linkedin.com/in/keerthiga-rajenthiram
   - name: Rumbidzai Chitakunye
-    img: /img/people/rumbidzai.jpg
+    img: /img/people/Rumbidzai.jpg
     desc: PhD Student
     website: https://www.linkedin.com/in/rumbidzai-chitakunye-b2b4aa178/
   - name: Engelbert Fellinger
@@ -140,11 +145,7 @@ team:
     img: /img/people/Kosta.png
     desc: Research Assistant
     website: https://www.linkedin.com/in/kosta-bakalinov-8a3339423/
-  - name: Aastha Pant
-    img: /img/people/Aastha.jpeg
-    desc: Postdoc Researcher
-    website: https://aasthapant.com/
-    url: https://www.linkedin.com/in/aastha-pant-ph-d-189012161/
+
 ---
 
 {% include list-squares.html items=page.team %}

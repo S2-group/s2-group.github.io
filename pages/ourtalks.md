@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Our talks
+title: Invited talks
 <!-- subtitle: X  -->
 ---
 

@@ -28,11 +28,12 @@ navbar-links:
   Our research:
     - Publications: "https://research.vu.nl/en/organisations/software-and-sustainability-s2/publications/" 
     - Projects: "pages/projects"
-    - Green Lab: "pages/greenlab" 
-    - Talks: "pages/talks"
+    - Green Lab: "pages/greenlab"
   Software: "pages/software"
   Awards: "pages/awards"
-  Our talks: "pages/ourtalks"
+  Talks:
+    - Our talks: "pages/talks"
+    - Invited talks: "pages/ourtalks"
   Contact: "pages/contact"
 
 # Image to show in the navigation bar - image must be a square (width = height)

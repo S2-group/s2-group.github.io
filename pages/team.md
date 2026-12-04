@@ -29,7 +29,7 @@ team:
     github: https://github.com/xJREB
     twitter: https://twitter.com/JREB1990
   - name: Dr. Vincenzo Stoico
-    img: /img/people/vincenzo.jpg
+    img: /img/people/Vincenzo.jpg
     desc: Assistant Professor
     website: https://vstoico.gitlab.io
     url: https://vstoico.gitlab.io
@@ -136,6 +136,10 @@ team:
     img: /img/people/moriah.jpg
     desc: Scientific Assistant
     website: https://www.linkedin.com/in/moriah-owens/
+  - name: Kosta Bakalinov
+    img: /img/people/Kosta.png
+    desc: Research Assistant
+    website: https://www.linkedin.com/in/kosta-bakalinov-8a3339423/
   - name: Aastha Pant
     img: /img/people/Aastha.jpeg
     desc: Postdoc Researcher
